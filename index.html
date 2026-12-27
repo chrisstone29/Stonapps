@@ -30,6 +30,7 @@ nav a{color:var(--muted);text-decoration:none;font-size:.95rem;margin-right:12px
 .btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent);padding:9px 18px}
 h2{font-size:1.5rem;margin:40px 0 16px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px}
+.card+.card{margin-top:24px}
 .head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
 .appicon{width:64px;height:64px;border-radius:16px;object-fit:cover;flex-shrink:0}
 .card h3{margin:0;font-size:1.3rem}
@@ -127,6 +128,56 @@ footer{border-top:1px solid var(--border);margin-top:48px;padding:24px 0;color:v
 <a class="btn alt" href="BudgetPulse.apk" download data-l="fr">Télécharger l’APK</a>
 <a class="btn alt" href="BudgetPulse.apk" download data-l="en" hidden>Download the APK</a>
 </div>
+
+<div class="card">
+<div class="head">
+<img class="appicon" src="techfinder_icon.png" alt="Logo TechFinder">
+<div>
+<h3>TechFinder</h3>
+<div class="meta">Android · 12 Mo / MB</div>
+</div>
+</div>
+
+<p data-l="fr">Trouvez la technologie qui vous correspond : explorez 35 catégories, filtrez selon vos critères et posez vos questions à l’assistant IA.</p>
+<p data-l="en" hidden>Find the technology that fits you: explore 35 categories, filter by your criteria and ask the AI assistant your questions.</p>
+
+<img class="feature" src="techfinder_feature-graphic.png" alt="TechFinder" loading="lazy">
+
+<div class="shots">
+<img src="techfinder_store_screenshot_2.png" alt="Catégories de TechFinder" loading="lazy">
+<img src="techfinder_store_screenshot_3.png" alt="Filtres de recherche" loading="lazy">
+<img src="techfinder_store_screenshot_5.png" alt="Résultats de recherche" loading="lazy">
+<img src="techfinder_store_screenshot_1.png" alt="Assistant IA" loading="lazy">
+<img src="techfinder_store_screenshot_4.png" alt="Profil" loading="lazy">
+</div>
+
+<details data-l="fr">
+<summary>Lire la description complète</summary>
+<p>TechFinder est un guide technologique qui vous aide à choisir vos appareils.</p>
+<ul>
+<li><strong>35 catégories :</strong> smartphones, montres, téléviseurs, ordinateurs et bien plus.</li>
+<li><strong>Recherche précise :</strong> filtrez par budget, RAM, stockage, processeur ou écran.</li>
+<li><strong>Assistant IA :</strong> explications, comparaisons et alternatives moins chères.</li>
+<li><strong>Personnalisation :</strong> choisissez votre pays et votre devise.</li>
+</ul>
+<p>Vérifiez toujours le prix et le stock auprès de la boutique avant d’acheter.</p>
+</details>
+
+<details data-l="en" hidden>
+<summary>Read the full description</summary>
+<p>TechFinder is a tech guide that helps you choose your devices.</p>
+<ul>
+<li><strong>35 categories:</strong> smartphones, watches, TVs, computers and more.</li>
+<li><strong>Precise search:</strong> filter by budget, RAM, storage, processor or screen.</li>
+<li><strong>AI assistant:</strong> explanations, comparisons and cheaper alternatives.</li>
+<li><strong>Personalisation:</strong> choose your country and currency.</li>
+</ul>
+<p>Always check price and stock with the shop before buying.</p>
+</details>
+
+<a class="btn alt" href="techfinder.apk" download data-l="fr">Télécharger l’APK</a>
+<a class="btn alt" href="techfinder.apk" download data-l="en" hidden>Download the APK</a>
+</div>
 </section>
 
 <section id="confidentialite">
@@ -134,6 +185,8 @@ footer{border-top:1px solid var(--border);margin-top:48px;padding:24px 0;color:v
 <h2 data-l="en" hidden>Privacy policy</h2>
 <p data-l="fr">Les applications Stonapps respectent ta vie privée. BudgetPulse fonctionne entièrement hors-ligne : aucun compte n’est requis, aucune donnée personnelle n’est collectée ni partagée avec des tiers, et les données saisies restent uniquement sur ton appareil.</p>
 <p data-l="en" hidden>Stonapps apps respect your privacy. BudgetPulse works entirely offline: no account is required, no personal data is collected or shared with third parties, and the data you enter stays on your device only.</p>
+<p data-l="fr">TechFinder utilise Internet : tes questions et critères de recherche peuvent être envoyés à des services en ligne (assistant IA, recherche Google) pour obtenir des réponses. N’y saisis pas d’informations sensibles. Tu peux effacer tes données depuis le profil de l’application.</p>
+<p data-l="en" hidden>TechFinder uses the Internet: your questions and search criteria may be sent to online services (AI assistant, Google search) to get answers. Do not enter sensitive information. You can erase your data from the app’s profile screen.</p>
 </section>
 
 <section id="contact">
@@ -161,4 +214,4 @@ setLang(nav.indexOf('fr')===0?'fr':'en');
 })();
 </script>
 </body>
-  </html>
+</html>
